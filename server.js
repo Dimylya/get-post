@@ -1,7 +1,4 @@
-const { error } = require('console');
 const express = require('express');
-const { parse } = require('path');
-const { title } = require('process');
 const app = express();
 
 app.set('view engine', 'ejs');
